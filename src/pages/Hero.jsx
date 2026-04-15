@@ -1,6 +1,6 @@
 import { CalendarClock } from "lucide-react";
 import Button from "../components/Buttons";
-import heroImg from "../assets/Hero-img.JPG";
+import heroImg from "../assets/Hero-img.jpg";
 
 const Hero = () => {
   return (
