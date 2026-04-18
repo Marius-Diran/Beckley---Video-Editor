@@ -39,7 +39,7 @@ const Projects = () => {
         </div>
 
         {/* Project Cards */}
-        <div className="grid grid-cols-2 gap-6 max-sm:grid-cols-1 max-sm:px-2">
+        <div className="grid grid-cols-2 mt-12 gap-6 max-sm:grid-cols-1 max-sm:px-2">
           {projects.map((project, idx) => {
             return (
               <div key={idx} className="rounded-lg overflow-hidden bg-bg-card">
@@ -62,7 +62,7 @@ const Projects = () => {
                       return (
                         <span
                           key={tagidx}
-                          className="text-sm text-text-muted px-3"
+                          className="text-sm text-text-muted px-3 py-1 glass-dark rounded-full max-sm:text-xs"
                         >
                           {tag}
                         </span>

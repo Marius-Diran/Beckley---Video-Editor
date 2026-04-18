@@ -2,6 +2,7 @@ import Navbar from "./layout/Navbar";
 import Hero from "./pages/Hero";
 import About from "./pages/About";
 import Projects from "./pages/Projects";
+import Approach from "./pages/Approach";
 
 const App = () => {
   return (
@@ -14,6 +15,7 @@ const App = () => {
           <Hero />
           <About />
           <Projects />
+          <Approach />
         </main>
       </div>
     </section>
