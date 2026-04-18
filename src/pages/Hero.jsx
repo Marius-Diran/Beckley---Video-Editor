@@ -10,13 +10,13 @@ const Hero = () => {
       <div className="hero-leak absolute inset-0" />
 
       {/* Hero Content */}
-      <div className="relative container mx-auto space-y-5">
+      <div className="relative container mx-auto mt-56 max-sm:mt-40">
         {/* Top Content */}
-        <div className="flex flex-col gap-3 text-center w-3xl mx-auto max-sm:w-full">
+        <div className="flex flex-col gap-3 text-center w-3xl mx-auto max-sm:w-full max-sm:px-2">
           <h1 className="text-6xl text-text-primary bold leading-tight max-sm:text-4xl">
             Your Story Deserves to Be Seen
           </h1>
-          <p className="text-lg text-text-muted leading-relaxed max-sm:text-base max-sm:px-4">
+          <p className="text-lg text-text-muted leading-relaxed max-sm:text-base">
             Professional editing that elevates your brand and keeps your
             audience engaged. From concept to delivery, I create videos that get
             results.
