@@ -3,6 +3,9 @@ import Hero from "./pages/Hero";
 import About from "./pages/About";
 import Projects from "./pages/Projects";
 import Approach from "./pages/Approach";
+import Services from "./pages/Service";
+import Testimonials from "./pages/Testimonials";
+import Contact from "./pages/Contact";
 
 const App = () => {
   return (
@@ -16,6 +19,9 @@ const App = () => {
           <About />
           <Projects />
           <Approach />
+          <Services />
+          <Testimonials />
+          <Contact />
         </main>
       </div>
     </section>
