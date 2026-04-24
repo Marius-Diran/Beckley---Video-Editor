@@ -61,9 +61,9 @@ const Testimonials = () => {
 
         <div className="relative overflow-hidden">
           {/* Left fade */}
-          <div className="absolute top-0 left-0 w-12 sm:w-24 h-full bg-gradient-to-r from-[#110e0f] to-transparent z-10 pointer-events-none" />
+          <div className="absolute top-0 left-0 w-12 sm:w-24 h-full bg-linear-to-r from-[#110e0f] to-transparent z-10 pointer-events-none" />
           {/* Right fade */}
-          <div className="absolute top-0 right-0 w-12 sm:w-24 h-full bg-gradient-to-l from-[#110e0f] to-transparent z-10 pointer-events-none" />
+          <div className="absolute top-0 right-0 w-12 sm:w-24 h-full bg-linear-to-l from-[#110e0f] to-transparent z-10 pointer-events-none" />
 
           <div
             className="flex gap-5 sm:gap-8 testimonial-scroll py-2 sm:py-4"
