@@ -33,7 +33,7 @@ const servicesHighlight = [
 
 const Service = () => {
   return (
-    <section className="mt-30 px-4 sm:px-6">
+    <section id="services" className="mt-30 px-4 sm:px-6">
       <div className="container mx-auto space-y-4">
         <div className="text-center">
           <h1 className="text-4xl font-bold">Our Best Services</h1>

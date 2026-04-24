@@ -6,6 +6,7 @@ import Approach from "./pages/Approach";
 import Services from "./pages/Service";
 import Testimonials from "./pages/Testimonials";
 import Contact from "./pages/Contact";
+import Footer from "./layout/Footer";
 
 const App = () => {
   return (
@@ -23,6 +24,10 @@ const App = () => {
           <Testimonials />
           <Contact />
         </main>
+
+        <footer>
+          <Footer />
+        </footer>
       </div>
     </section>
   );

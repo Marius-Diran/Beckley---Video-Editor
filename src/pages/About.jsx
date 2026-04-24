@@ -2,7 +2,7 @@ import aboutImg from "../assets/About-img.png";
 
 const About = () => {
   return (
-    <section className="mt-30 px-4 sm:px-6">
+    <section id="about" className="mt-30 px-4 sm:px-6">
       <div className="container mx-auto space-y-4">
         {/* About Content */}
         <div className="flex items-center gap-10 sm:gap-20 flex-col-reverse sm:flex-row">
