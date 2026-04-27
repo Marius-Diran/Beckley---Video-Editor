@@ -22,7 +22,7 @@ const Footer = () => {
   return (
     <section className="mt-30 bg-[#101010]">
       <div className="container mx-auto text-center py-4">
-        <div className="w-30 mx-auto">
+        <div className="w-30 mx-auto mt-8">
           <img src={logo} alt="LUWA Logo" className="w-full object-cover" />
         </div>
 

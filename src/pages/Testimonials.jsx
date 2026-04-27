@@ -5,35 +5,35 @@ const testimonialsData = [
     image: "https://randomuser.me/api/portraits/women/44.jpg",
     name: "Emily Johnson",
     feedback:
-      "Working with Beckley was an absolute pleasure! Her attention to detail and creative vision transformed my raw footage into a cinematic masterpiece. I couldn't be happier with the final result.",
+      "Working with Beckley was an absolute pleasure! His attention to detail and creative vision transformed my raw footage into a cinematic masterpiece. I couldn't be happier with the final result.",
     category: "Short-Film",
   },
   {
     image: "https://randomuser.me/api/portraits/men/33.jpg",
     name: "Michael Brown",
     feedback:
-      "Beckley's expertise in video editing is unmatched. She brought my vision to life with her creative approach and technical skills. The final product exceeded my expectations.",
+      "Beckley's expertise in video editing is unmatched. He brought my vision to life with his creative approach and technical skills. The final product exceeded my expectations.",
     category: "Shorts & Reels",
   },
   {
     image: "https://randomuser.me/api/portraits/women/55.jpg",
     name: "Sophia Davis",
     feedback:
-      "I had a fantastic experience working with Beckley. Her professionalism and dedication to delivering high-quality work were evident throughout the entire process.",
+      "I had a fantastic experience working with Beckley. His professionalism and dedication to delivering high-quality work were evident throughout the entire process.",
     category: "Short-Film",
   },
   {
     image: "https://randomuser.me/api/portraits/men/22.jpg",
     name: "James Wilson",
     feedback:
-      "Beckley is a true artist when it comes to video editing. Her creativity and attention to detail are exceptional. The final product was visually stunning and emotionally impactful.",
+      "Beckley is a true artist when it comes to video editing. His creativity and attention to detail are exceptional. The final product was visually stunning and emotionally impactful.",
     category: "Commercial Video",
   },
   {
     image: "https://randomuser.me/api/portraits/women/66.jpg",
     name: "Olivia Martinez",
     feedback:
-      "Working with Beckley was an absolute delight! Her passion for video editing shines through in every project. The final video she created was nothing short of amazing.",
+      "Working with Beckley was an absolute delight! His passion for video editing shines through in every project. The final video he created was nothing short of amazing.",
     category: "Corporate Video",
   },
 ];
